@@ -8,7 +8,7 @@
 [![Version](https://img.shields.io/badge/version-1.4.0-1f5eff?style=flat-square)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20%C2%B7%20Android%208%2B-0f172a?style=flat-square)](#-下载与安装)
 [![Electron](https://img.shields.io/badge/Electron-45-47848f?style=flat-square&logo=electron&logoColor=white)](nowopc-desktop/package.json)
-[![CI](https://github.com/ogopc/nowopc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ogopc/nowopc/actions/workflows/ci.yml)
+[![CI](https://github.com/ewwzf/nowopc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ewwzf/nowopc/actions/workflows/ci.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-2ea44f?style=flat-square)](CONTRIBUTING.md)
 
 [中文](README.md) · [English](README.en.md) · [官网](https://nowopc.com) · [更新日志](CHANGELOG.md)
@@ -160,7 +160,7 @@ flowchart TB
 需要 Node.js 20+：
 
 ```bash
-git clone https://github.com/ogopc/nowopc.git
+git clone https://github.com/ewwzf/nowopc.git
 cd nowopc/nowopc-desktop
 npm install
 npm start
