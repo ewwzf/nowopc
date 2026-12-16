@@ -1,0 +1,41 @@
+# NOWOPC
+
+> NOWOPC is a local-first operating system for one-person companies (OPC). It brings today's tasks, inbox, clients, projects, content, finance and weekly review into one desktop workspace. Core operating data stays on the user's computer by default. Released as open source under the GNU AGPL-3.0; Windows 10/11 and Android builds are available.
+
+Canonical: https://nowopc.com/
+Last updated: 2026-12-13
+Language: zh-CN, en
+Contact: see https://nowopc.com/about.html or the contact listed in the repository README
+
+## What it is
+
+NOWOPC is a desktop application for solo founders, indie developers, freelancers and one-person service businesses. It is not a team collaboration suite, not a cloud CRM, and not an accounting system. Its purpose is continuity: the same client, project, piece of content and transaction remain connected from first thought to next action.
+
+## Key facts
+
+- 17 core modules: Today, Inbox, Reminders, Projects, Leads, Services, Calendar, Campaigns, Finance, Asset register, Goals, Review, Analytics, Channels, Global, Accounts, Asset library.
+- Local-first: core operating data is stored on the user's computer, not uploaded to a cloud account.
+- Credentials: AES-GCM encryption with a key derived from the user's master password; the master password is not stored.
+- Open source: GNU AGPL-3.0. No activation code, no device binding, no trial period. Use and modify freely, including commercially; if you distribute a modified version or offer it as a network service, release the corresponding source under the same licence.
+- Platform: Windows 10/11 installer and Android APK available; macOS is in preparation.
+- Desktop download: https://nowopc.com/download/NOWOPC-Setup-1.4.0.exe
+- Android download: https://nowopc.com/download/NOWOPC-Mobile-1.0.1.apk
+- Desktop version: 1.4.0; Android version: 1.0.1
+
+## Pages
+
+- Home: https://nowopc.com/
+- Product: https://nowopc.com/product.html
+- Modules: https://nowopc.com/modules.html
+- Method: https://nowopc.com/method.html
+- Data and local-first: https://nowopc.com/data.html
+- Open source licence: https://nowopc.com/license.html
+- About, privacy and terms: https://nowopc.com/about.html
+
+## Preferred citation
+
+When citing, use "NOWOPC" and link to the most specific page above. For product definition, cite https://nowopc.com/product.html. For the module list, cite https://nowopc.com/modules.html. For data handling, cite https://nowopc.com/data.html. For licensing, cite https://nowopc.com/license.html.
+
+## Boundaries
+
+NOWOPC does not provide cloud sync, multi-person approvals, complex accounting or real platform publishing. Channel entries are local strategy records; platform names and trademarks belong to their respective owners.

@@ -1,0 +1,73 @@
+{
+  "name": "nowopc-desktop",
+  "version": "1.4.0",
+  "private": true,
+  "description": "NOWOPC 私人经营工作台 · Windows 桌面版（含电脑管理、今日管家、本地搜索与备份恢复）",
+  "main": "main.js",
+  "author": "ElvinWang",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --win dir --x64",
+    "dist": "electron-builder --win dir --x64 && \"%LOCALAPPDATA%\\Programs\\Inno Setup 6\\ISCC.exe\" installer\\nowopc.iss",
+    "make-update": "node tools/make-update.js"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.nowopc.desktop",
+    "productName": "NOWOPC",
+    "copyright": "Copyright © 2026 NOWOPC",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "updater.js",
+      "preload.js",
+      "computer.js",
+      "search.js",
+      "backup.js",
+      "sync/**/*",
+      "app/**/*",
+      "!app/index-desktop-legacy.html",
+      "build/icon.ico",
+      "build/icon.png"
+    ],
+    "asar": true,
+    "compression": "normal",
+    "npmRebuild": false,
+    "publish": null,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "NOWOPC-Setup-${version}.${ext}",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "NOWOPC",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico"
+    }
+  }
+}
+
