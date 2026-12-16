@@ -1,0 +1,38 @@
+# 私有资料与备份（不进入公开仓库）
+_private/
+
+# 依赖
+node_modules/
+nowopc-desktop/node_modules/
+
+# 构建产物
+nowopc-desktop/dist/
+nowopc-desktop/updates/
+nowopc-android/build/
+nowopc-android/dist/
+*.exe
+*.apk
+*.asar
+
+# 密钥与证书，绝不入库
+*.jks
+*.keystore
+*.pfx
+*.p12
+*.pem
+*.key
+nowopc-android/keystore/
+nowopc-desktop/sync/.env
+
+# 环境与日志
+.env
+.env.local
+*.log
+npm-debug.log*
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
