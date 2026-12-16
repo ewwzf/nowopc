@@ -1,0 +1,74 @@
+name: 🐞 Bug 反馈 / Bug report
+description: 遇到问题请按模板填写，方便快速复现与定位
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先搜索是否已有类似 Issue。
+        ⚠️ **安全问题请不要在这里提交**，请按 [SECURITY.md](https://github.com/ogopc/nowopc/blob/main/SECURITY.md) 私下反馈。
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      description: 问题发生在哪个端？
+      options:
+        - Windows 桌面端
+        - Android 端
+        - 官网 / 文档
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 例如 1.4.0（设置页或安装包文件名里可以看到）
+      placeholder: "1.4.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 发生了什么？期望的结果是什么？
+      placeholder: 请尽量具体描述现象与期望行为。
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 一步一步写清楚，方便复现
+      placeholder: |
+        1. 打开 …
+        2. 点击 …
+        3. 看到 …
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 截图 / 报错日志（可选）
+      description: 可拖入截图。请先打码个人信息、凭据与真实金额
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 自查
+      options:
+        - label: 我已搜索过现有 Issue，没有重复
+          required: true
+        - label: 内容中不包含真实密钥、客户数据等敏感信息
+          required: true
+        - label: 这不是安全问题（安全问题请按 SECURITY.md 私下反馈）
+          required: true

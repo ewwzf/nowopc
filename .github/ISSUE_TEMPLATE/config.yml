@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 先看常见问题与文档
+    url: https://github.com/ogopc/nowopc/blob/main/docs/FAQ.md
+    about: 数据存哪、忘记密码、许可证、打包与热更新等常见问题
+  - name: 🔐 安全问题私下反馈
+    url: mailto:rankide@163.com
+    about: 请勿在公开 Issue 中披露安全问题，按 SECURITY.md 发邮件联系
