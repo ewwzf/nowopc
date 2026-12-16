@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         大改动建议先在这里讨论方案，避免写了很久却发现方向不一致。
-        也欢迎直接提 PR（见 [CONTRIBUTING.md](https://github.com/ogopc/nowopc/blob/main/CONTRIBUTING.md)）。
+        也欢迎直接提 PR（见 [CONTRIBUTING.md](https://github.com/ewwzf/nowopc/blob/main/CONTRIBUTING.md)）。
 
   - type: dropdown
     id: area

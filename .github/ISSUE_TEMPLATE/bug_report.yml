@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         感谢反馈！提交前请先搜索是否已有类似 Issue。
-        ⚠️ **安全问题请不要在这里提交**，请按 [SECURITY.md](https://github.com/ogopc/nowopc/blob/main/SECURITY.md) 私下反馈。
+        ⚠️ **安全问题请不要在这里提交**，请按 [SECURITY.md](https://github.com/ewwzf/nowopc/blob/main/SECURITY.md) 私下反馈。
 
   - type: dropdown
     id: platform
