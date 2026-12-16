@@ -238,7 +238,7 @@ Blue-and-white with glassmorphism and a subtle night-sky feel: soft gradient bac
 - [ ] More usage-sync providers
 - [ ] Plugin modules and template sharing
 
-Have an idea? Open an [issue](../../issues) or send a PR — read [`CONTRIBUTING.md`](CONTRIBUTING.md) first.
+Have an idea? Start a [discussion](../../discussions), open an [issue](../../issues) or send a PR — read [`CONTRIBUTING.md`](CONTRIBUTING.md) first.
 
 ## 🤝 Contributing
 

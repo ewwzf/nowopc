@@ -238,7 +238,7 @@ node server.js
 - [ ] 更多厂商用量同步
 - [ ] 插件化模块与模板分享
 
-有想法？欢迎开 [Issue](../../issues) 或直接提 PR——改动前先读 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+有想法？欢迎到 [Discussions](../../discussions) 交流、开 [Issue](../../issues) 或直接提 PR——改动前先读 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
 ## 🤝 参与贡献
 

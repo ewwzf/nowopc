@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 💬 使用交流与想法讨论
+    url: https://github.com/ewwzf/nowopc/discussions
+    about: 使用问题、玩法分享、功能想法欢迎到 Discussions 讨论
   - name: 📖 先看常见问题与文档
     url: https://github.com/ewwzf/nowopc/blob/main/docs/FAQ.md
     about: 数据存哪、忘记密码、许可证、打包与热更新等常见问题
